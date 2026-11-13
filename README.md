@@ -13,18 +13,18 @@ Feel free to explore the projects below and see the work I’ve put into develop
 - **[AI MealGenerator App](https://github.com/marcusj12/Meal-generator/tree/main)**
 
 - **[Xcode Transport App](https://github.com/marcusj12/TransportApp)**
-<!--
+
 ## ⚠️ Vulnerability Management Projects
 
 - **[Vulnerability Management Program Implementation](https://github.com/marcusj12/vulnerability-management-program)**
--->
+
 ## 🚨 Threat Hunting and Security Operations Projects
 
 - **[AutoLogHunter (Python Detection Script)](https://github.com/marcusj12/AutoLogHunter-Python-Scripting-)**
 - **[NMAP Vulnerability Scanner](https://github.com/marcusj12/Vulnerability-Scanning-Lab)**
-<!--
+
 - **[Threat Hunting Scenario (Tor Browser Usage)](https://github.com/marcusj12/threat-hunting-scenario-tor-)**
- -->
+
  - **[Azure SignInLog Workbook](https://github.com/marcusj12/Azure-SignInLog-Workbook/tree/main)**
 
  ## :desktop_computer: Systems Administration & Infrastructure Projects
