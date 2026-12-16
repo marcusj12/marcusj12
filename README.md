@@ -32,15 +32,22 @@ Endpoint investigation in Defender for Endpoint KQL MDE
 
 <hr/>
 
-Currently building
+## Currently building:
+
 [ ] Active Directory Part 2: Group Policy, client join, file-share permissions
+
 [ ] Hybrid identity: syncing AD to Entra ID, then Conditional Access and MFA
+
 [ ] Non-human identity audit: inventorying service principals, app registrations and managed identities in Azure
-Tools I've used in these projects
+
+## Tools I've used in these projects:
 
 Identity: Active Directory, Group Policy, Entra ID sign-in logs, MFA
+
 Cloud & security: Microsoft Azure, Microsoft Sentinel, Defender for Endpoint, Tenable
+
 Scripting & query: PowerShell, KQL, Python, Bash
+
 Infrastructure: Windows Server 2022, Windows 11, Linux, DNS, DHCP, VirtualBox
 
 ## 🤳 Connect With Me
