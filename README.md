@@ -11,13 +11,8 @@ B.A. Computer Science, Rhode Island College · CompTIA Security+ · ~4.5 years i
 These projects demonstrate my approach to building, testing, troubleshooting, continuously improving my security solutions and knowledge base.
 Feel free to explore the projects below and see the work I’ve put into developing practical cybersecurity skills and strengthening security operations.
 
-## ⚠️ Vulnerability Management Projects
-
-- **[Vulnerability Management Program Implementation](https://github.com/marcusj12/vulnerability-management-program)**
-
 ## 🚨 Threat Hunting and Security Operations Projects
 
-- **[AutoLogHunter (Python Detection Script)](https://github.com/marcusj12/AutoLogHunter-Python-Scripting-)**
 - **[NMAP Vulnerability Scanner](https://github.com/marcusj12/Vulnerability-Scanning-Lab)**
 
 - **[Threat Hunting Scenario (Tor Browser Usage)](https://github.com/marcusj12/threat-hunting-scenario-tor-)**
@@ -41,6 +36,13 @@ Feel free to explore the projects below and see the work I’ve put into develop
 - **[AI MealGenerator App](https://github.com/marcusj12/Meal-generator/tree/main)**
 
 - **[Xcode Transport App](https://github.com/marcusj12/TransportApp)**
+
+## ⚠️ Vulnerability Management Projects
+
+- **[Vulnerability Management Program Implementation](https://github.com/marcusj12/vulnerability-management-program)**
+
+- **[AutoLogHunter (Python Detection Script)](https://github.com/marcusj12/AutoLogHunter-Python-Scripting-)**
+
 -->
 <!--
 <img width="35" alt="image" src="https://github.com/user-attachments/assets/2f41c7cd-5ea8-4475-b451-a37161b6c3fb"> 
