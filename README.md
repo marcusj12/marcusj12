@@ -1,18 +1,15 @@
-# Hi, I'm <a href="https://www.linkedin.com/in/marcus-jennings/"> Marcus Jennings</a>, Welcome to my IT, Cybersecurity and Developer Project Portfolio 🔐
+# Hi, I'm <a href="https://www.linkedin.com/in/marcus-jennings/"> Marcus Jennings</a>, Welcome to my IT Support Identity & Cloud Security Portfolio🔐
 ##### *A never ending journey of life long learning*
 
-This portfolio showcases my practical work across areas such as AI, vulnerability management, threat detection, security operations, and security automation, Eningeering. Each project is designed to strengthen my technical skills.
+
+### IT Support → Identity & Cloud Security
+
+I'm an IT professional moving into identity and access management, focused on the Microsoft stack (Active Directory, Entra ID, Azure) and on securing non-human identities: service accounts, app registrations and managed identities.
+
+B.A. Computer Science, Rhode Island College · CompTIA Security+ · ~4.5 years in IT support and security operations
 
 These projects demonstrate my approach to building, testing, troubleshooting, continuously improving my security solutions and knowledge base.
-
 Feel free to explore the projects below and see the work I’ve put into developing practical cybersecurity skills and strengthening security operations.
-
-
-## 🥞💻 Full-Stack & AI Projects 
-
-- **[AI MealGenerator App](https://github.com/marcusj12/Meal-generator/tree/main)**
-
-- **[Xcode Transport App](https://github.com/marcusj12/TransportApp)**
 
 ## ⚠️ Vulnerability Management Projects
 
@@ -38,6 +35,13 @@ Feel free to explore the projects below and see the work I’ve put into develop
 
 [linkedin]: https://linkedin.com/in/marcus-jennings/
 
+<!--
+## 🥞💻 Full-Stack & AI Projects 
+
+- **[AI MealGenerator App](https://github.com/marcusj12/Meal-generator/tree/main)**
+
+- **[Xcode Transport App](https://github.com/marcusj12/TransportApp)**
+-->
 <!--
 <img width="35" alt="image" src="https://github.com/user-attachments/assets/2f41c7cd-5ea8-4475-b451-a37161b6c3fb"> 
 <img width="35" alt="image" src="https://github.com/user-attachments/assets/77649969-9910-4994-8b96-74a116cfb2a8">
