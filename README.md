@@ -18,7 +18,7 @@ A Microsoft Sentinel workbook that maps risky and anonymized (VPN / proxy / Tor)
 The goal is to tell a traveling employee on a VPN apart from an attacker using stolen credentials. Microsoft Sentinel Entra ID sign-in logs KQL Defender for Endpoint
 
 
-- **[Windows Active Directory(Identity and Access Management)](https://github.com/marcusj12/Widows-AD-Identity-and-Access)**
+- **[Windows Active Directory(Identity and Access Management)](https://github.com/marcusj12/Windows-AD-Identity-and-Access)**
 A Windows Server 2022 domain built from scratch, covering DNS, DHCP, an OU structure by department, and PowerShell provisioning that creates users from a CSV and assigns security groups by department.
 Part 2 (Group Policy, domain-joined clients, NTFS file permissions) is in progress. Windows Server 2022 AD DS PowerShell DNS / DHCP Group Policy
 
