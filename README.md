@@ -26,6 +26,7 @@ Part 2 (Group Policy, domain-joined clients, NTFS file permissions) is in progre
 ## 🚨 Security Operations:
 
 - **[NMAP Vulnerability Scanner](https://github.com/marcusj12/Vulnerability-Scanning-Lab)**
+  
  Reconnaissance and web scanning in an isolated lab Nmap Nikto
 
 - **[Threat Hunting Scenario (Tor Browser Usage)](https://github.com/marcusj12/threat-hunting-scenario-tor-)**
