@@ -6,7 +6,7 @@
 
 I'm an IT professional moving into identity and access management, focused on the Microsoft stack (Active Directory, Entra ID, Azure) and on securing non-human identities: service accounts, app registrations and managed identities.
 
-B.A. Computer Science, Rhode Island College · CompTIA Security+ · ~4.5 years in IT support and security operations
+B.A. Computer Science, Rhode Island College · CompTIA Security+ · 3+ years in IT support and security operations
 
 These projects demonstrate my approach to building, testing, troubleshooting, continuously improving my security solutions and knowledge base.
 Feel free to explore the projects below and see the work I’ve put into developing practical cybersecurity skills and strengthening security operations.
@@ -30,15 +30,17 @@ Part 2 (Group Policy, domain-joined clients, NTFS file permissions) is in progre
 - **[Threat Hunting Scenario (Tor Browser Usage)](https://github.com/marcusj12/threat-hunting-scenario-tor-)**
 Endpoint investigation in Defender for Endpoint KQL MDE
 
+- **[Vulnerability Management Program Implementation](https://github.com/marcusj12/vulnerability-management-program)**
+
 <hr/>
 
 ## Currently building:
 
-[ ] Active Directory Part 2: Group Policy, client join, file-share permissions
+- [ ] Active Directory Part 2: Group Policy, client join, file-share permissions
 
-[ ] Hybrid identity: syncing AD to Entra ID, then Conditional Access and MFA
+- [ ] Hybrid identity: syncing AD to Entra ID, then Conditional Access and MFA
 
-[ ] Non-human identity audit: inventorying service principals, app registrations and managed identities in Azure
+- [ ] Non-human identity audit: inventorying service principals, app registrations and managed identities in Azure
 
 ## Tools I've used in these projects:
 
@@ -65,7 +67,7 @@ Infrastructure: Windows Server 2022, Windows 11, Linux, DNS, DHCP, VirtualBox
 
 ## ⚠️ Vulnerability Management Projects
 
-- **[Vulnerability Management Program Implementation](https://github.com/marcusj12/vulnerability-management-program)**
+
 
 - **[AutoLogHunter (Python Detection Script)](https://github.com/marcusj12/AutoLogHunter-Python-Scripting-)**
 
