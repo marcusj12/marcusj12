@@ -14,11 +14,12 @@ Feel free to explore the projects below and see the work I’ve put into develop
  ## Featured Projects:
 
 - **[Azure SignInLog Workbook](https://github.com/marcusj12/Azure-SignInLog-Workbook/tree/main)**
+  
 A Microsoft Sentinel workbook that maps risky and anonymized (VPN / proxy / Tor) sign-ins, then scores each successful risky sign-in against that user's own 14-day history.
 The goal is to tell a traveling employee on a VPN apart from an attacker using stolen credentials. Microsoft Sentinel Entra ID sign-in logs KQL Defender for Endpoint
 
-
 - **[Windows Active Directory(Identity and Access Management)](https://github.com/marcusj12/Windows-AD-Identity-and-Access)**
+  
 A Windows Server 2022 domain built from scratch, covering DNS, DHCP, an OU structure by department, and PowerShell provisioning that creates users from a CSV and assigns security groups by department.
 Part 2 (Group Policy, domain-joined clients, NTFS file permissions) is in progress. Windows Server 2022 AD DS PowerShell DNS / DHCP Group Policy
 
@@ -28,10 +29,13 @@ Part 2 (Group Policy, domain-joined clients, NTFS file permissions) is in progre
  Reconnaissance and web scanning in an isolated lab Nmap Nikto
 
 - **[Threat Hunting Scenario (Tor Browser Usage)](https://github.com/marcusj12/threat-hunting-scenario-tor-)**
+  
 Endpoint investigation in Defender for Endpoint KQL MDE
 
 - **[Vulnerability Management Program Implementation](https://github.com/marcusj12/vulnerability-management-program)**
 
+Ran a full vulnerability management cycle on Azure Windows and Linux VMs, from drafting the policy and getting stakeholder buy-in to authenticated Tenable scans and four rounds of scripted remediation. Total findings dropped from 30 to 6: 100% of critical, 90% of high and 76% of medium vulnerabilities fixed.
+`Tenable` `Microsoft Azure` `PowerShell` `Bash` `CVSS`
 <hr/>
 
 ## Currently building:
