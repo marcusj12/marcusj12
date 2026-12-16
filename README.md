@@ -1,4 +1,4 @@
-# Hi, I'm <a href="https://www.linkedin.com/in/marcus-jennings/"> Marcus Jennings</a>, Welcome to my IT Support Identity & Cloud Security Portfolio🔐
+# Hi, I'm <a href="https://www.linkedin.com/in/marcus-jennings/"> Marcus Jennings</a>, Welcome to my IT Support & Cloud Identity/Security Portfolio🔐
 ##### *A never ending journey of life long learning*
 
 
@@ -11,17 +11,25 @@ B.A. Computer Science, Rhode Island College · CompTIA Security+ · ~4.5 years i
 These projects demonstrate my approach to building, testing, troubleshooting, continuously improving my security solutions and knowledge base.
 Feel free to explore the projects below and see the work I’ve put into developing practical cybersecurity skills and strengthening security operations.
 
-## 🚨 Threat Hunting and Security Operations Projects
+ ## Featured Projects:
 
-- **[NMAP Vulnerability Scanner](https://github.com/marcusj12/Vulnerability-Scanning-Lab)**
+- **[Azure SignInLog Workbook](https://github.com/marcusj12/Azure-SignInLog-Workbook/tree/main)**
+A Microsoft Sentinel workbook that maps risky and anonymized (VPN / proxy / Tor) sign-ins, then scores each successful risky sign-in against that user's own 14-day history.
+The goal is to tell a traveling employee on a VPN apart from an attacker using stolen credentials. Microsoft Sentinel Entra ID sign-in logs KQL Defender for Endpoint
 
-- **[Threat Hunting Scenario (Tor Browser Usage)](https://github.com/marcusj12/threat-hunting-scenario-tor-)**
-
- - **[Azure SignInLog Workbook](https://github.com/marcusj12/Azure-SignInLog-Workbook/tree/main)**
-
- ## :desktop_computer: Systems Administration & Infrastructure Projects
 
 - **[Windows Active Directory(Identity and Access Management)](https://github.com/marcusj12/Widows-AD-Identity-and-Access)**
+A Windows Server 2022 domain built from scratch, covering DNS, DHCP, an OU structure by department, and PowerShell provisioning that creates users from a CSV and assigns security groups by department.
+Part 2 (Group Policy, domain-joined clients, NTFS file permissions) is in progress. Windows Server 2022 AD DS PowerShell DNS / DHCP Group Policy
+
+## 🚨 Security Operations:
+
+- **[NMAP Vulnerability Scanner](https://github.com/marcusj12/Vulnerability-Scanning-Lab)**
+ Reconnaissance and web scanning in an isolated lab Nmap Nikto
+
+- **[Threat Hunting Scenario (Tor Browser Usage)](https://github.com/marcusj12/threat-hunting-scenario-tor-)**
+Endpoint investigation in Defender for Endpoint KQL MDE
+
 <hr/>
 
 ## 🤳 Connect With Me
